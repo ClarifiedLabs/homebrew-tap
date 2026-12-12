@@ -1,16 +1,16 @@
 class HarnessMcpProxy < Formula
   desc "MCP proxy daemon and debug client for harness"
   homepage "https://github.com/ClarifiedLabs/harness"
-  url "https://github.com/ClarifiedLabs/harness/archive/refs/tags/v0.5.70.tar.gz"
-  sha256 "902960b6d55ff24bd5fb1b11640fe76d126be5229fe60a2b0609bff1c16dbd0b"
-  version "0.5.70"
+  url "https://github.com/ClarifiedLabs/harness/archive/refs/tags/v0.5.71.tar.gz"
+  sha256 "dcda2a1cfae142f103452eea90d5e201cd7e91c2c62eafa8944d6a90792ee026"
+  version "0.5.71"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/ClarifiedLabs/harness/releases/download/v0.5.70"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "591db3b8ebf631516da629f22bf6e7d9ecc159b41b6f488778a1c4dfd9cc103b"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "b28c360445f30f23720c31f0f1a02402ad9003bccfb460b164ccdcd0650fab0c"
-    sha256 cellar: :any,                 x86_64_linux: "e8dcdd70a62e92eb498cb98b56078cc7f203a347ac69d2a2ed91bd1515f9cbde"
+    root_url "https://github.com/ClarifiedLabs/harness/releases/download/v0.5.71"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "591592614712ab2d180b1f9686b93978ae9fde6e345cfde65685c7342dd97d50"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "8ca8e822e182c9182d96776b5f94bdd6b9c16a57be56899fe6be30d63f823d6b"
+    sha256 cellar: :any,                 x86_64_linux: "24054df1487492b2fbf42e566e7146b2cd14e68ba949e339120fff5b73c05bf7"
   end
 
   depends_on "go" => :build

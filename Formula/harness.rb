@@ -1,16 +1,16 @@
 class Harness < Formula
   desc "Tool-using LLM harness CLI"
   homepage "https://github.com/ClarifiedLabs/harness"
-  url "https://github.com/ClarifiedLabs/harness/archive/refs/tags/v0.5.70.tar.gz"
-  sha256 "902960b6d55ff24bd5fb1b11640fe76d126be5229fe60a2b0609bff1c16dbd0b"
-  version "0.5.70"
+  url "https://github.com/ClarifiedLabs/harness/archive/refs/tags/v0.5.71.tar.gz"
+  sha256 "dcda2a1cfae142f103452eea90d5e201cd7e91c2c62eafa8944d6a90792ee026"
+  version "0.5.71"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/ClarifiedLabs/harness/releases/download/v0.5.70"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "230bec7aac3e599e2ca76e65561772474e371677223c049156454eb3b90050fe"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "6ccbbce73c754b65b3ed82af6732e14646163147b7b96e96022a74a9032e798b"
-    sha256 cellar: :any,                 x86_64_linux: "c20fde0e3d9ccd656d4159b92a2dec7e418c310f5c95aa7cd07c8c82fce371e5"
+    root_url "https://github.com/ClarifiedLabs/harness/releases/download/v0.5.71"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "62681b4165998b3c42e229386d702ba5f7a60c5acd95a8a93ef7ac6baee19de3"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "8ed81e52a8b098b23754db5561ecf0071e2ea19427b2487377f013ec6eb8b8cd"
+    sha256 cellar: :any,                 x86_64_linux: "de625646784a50685c150e8405cd6b0c766e78fd69fbd5ce8adc62e88589ff0f"
   end
 
   depends_on "go" => :build
