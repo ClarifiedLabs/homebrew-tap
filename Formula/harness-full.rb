@@ -1,16 +1,16 @@
 class HarnessFull < Formula
   desc "Meta formula for the harness CLI and proxy binaries"
   homepage "https://github.com/ClarifiedLabs/harness"
-  url "https://github.com/ClarifiedLabs/harness/archive/refs/tags/v0.5.71.tar.gz"
-  sha256 "dcda2a1cfae142f103452eea90d5e201cd7e91c2c62eafa8944d6a90792ee026"
-  version "0.5.71"
+  url "https://github.com/ClarifiedLabs/harness/archive/refs/tags/v0.5.72.tar.gz"
+  sha256 "b80bbeb1bdce8cbeddcc906d97254401543207ac768dc857ae27b9646b62c6d6"
+  version "0.5.72"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/ClarifiedLabs/harness/releases/download/v0.5.71"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "d9dc90498e0beac42c99a475b6e6b169bb998f0167ecb7218ca524cbcfd541bc"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "516bc38d53dfee5975c9c4fedc3e8d30ea777c1ccec79e2e637750f0819f91ee"
-    sha256 cellar: :any_skip_relocation, x86_64_linux: "f5e4ad80ee352d15eda528665d0789d21b4b3eb83852c50e8d70c8191f07b69a"
+    root_url "https://github.com/ClarifiedLabs/harness/releases/download/v0.5.72"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "b62947818c25cafb6fa96256e261594079c74706d4cc813d8008bdc4c1e0ed1f"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "4ab8ac2cd25335ff5189ee8f1deab4866313711401c5247e3ac133b2351fb625"
+    sha256 cellar: :any_skip_relocation, x86_64_linux: "1527c9e2bc1096f8c4e3c1c8b9bcb305045e370c572a1f941af3b7271d73d610"
   end
 
   depends_on "harness"
