@@ -1,16 +1,16 @@
 class HarnessModelProxy < Formula
   desc "Provider and model proxy for harness"
   homepage "https://github.com/ClarifiedLabs/harness"
-  url "https://github.com/ClarifiedLabs/harness/archive/refs/tags/v0.5.72.tar.gz"
-  sha256 "b80bbeb1bdce8cbeddcc906d97254401543207ac768dc857ae27b9646b62c6d6"
-  version "0.5.72"
+  url "https://github.com/ClarifiedLabs/harness/archive/refs/tags/v0.5.73.tar.gz"
+  sha256 "7f60f8e008b79df571269388dd93ba16c9d348775461296f4658ec25e34712ff"
+  version "0.5.73"
   license "MIT"
 
   bottle do
-    root_url "https://github.com/ClarifiedLabs/harness/releases/download/v0.5.72"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "ebdd6ceb2001ca621bb208feb543d14beba3ebfbf4db54d61f56f6471a70694f"
-    sha256 cellar: :any_skip_relocation, arm64_linux:  "5d6c2ac6eb89dbc744d30ccfc450c9946ea531cd8a58e080b34bbb4431ae2f9c"
-    sha256 cellar: :any,                 x86_64_linux: "1b639d4c985a1164d7fe3ef14fc38596906878f1b3ec58a35eccb869c6a02f2a"
+    root_url "https://github.com/ClarifiedLabs/harness/releases/download/v0.5.73"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:  "a855305eb970d757d2f4f360b97966e2e33d6572699014b0d18a368f79a965df"
+    sha256 cellar: :any_skip_relocation, arm64_linux:  "674516b3c19ae1c518889253513bdb95bfa89cd58c166520ab718eeb3ecca73f"
+    sha256 cellar: :any,                 x86_64_linux: "85c47a4cf561a65a73c9d1ec51e9e4baf917fe0583ea0384e6de5816ba36637b"
   end
 
   depends_on "go" => :build
